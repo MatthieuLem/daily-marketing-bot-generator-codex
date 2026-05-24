@@ -1,0 +1,9 @@
+node_modules
+dist
+.npm-cache
+.vite
+screenshots
+.vercel
+.vercel-data
+.vercel-global
+.vercel-local
